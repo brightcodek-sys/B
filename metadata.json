@@ -1,0 +1,6 @@
+{
+  "name": "DeckOS",
+  "description": "Turn any Android tablet into a Windows 11, macOS, or Ubuntu/Debian desktop PC launcher with real windowed apps, taskbars, docks, and app launching.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
